@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="0bb39a1c-dd1a-4b8d-8542-9b84df77b218">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.СБ_СебестоимостьТоваров" category="Record">
+				<xr:TypeId>8dee307a-4e34-44da-9f36-b27ef8c4a631</xr:TypeId>
+				<xr:ValueId>b67dcee8-205f-4893-85e4-2839d835b7b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.СБ_СебестоимостьТоваров" category="Manager">
+				<xr:TypeId>28e4ed25-899e-4d4e-a7e6-7c115d37f5a4</xr:TypeId>
+				<xr:ValueId>a248b630-72f0-46fa-a7e5-8931df1f2378</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.СБ_СебестоимостьТоваров" category="Selection">
+				<xr:TypeId>b3e71a41-f4b5-434c-8e25-f302b93a2239</xr:TypeId>
+				<xr:ValueId>dd7c40ad-0a82-423b-ac65-22b708fdf151</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.СБ_СебестоимостьТоваров" category="List">
+				<xr:TypeId>88dc844c-f461-432c-92e6-74416d78b34f</xr:TypeId>
+				<xr:ValueId>e93a3793-9ce1-4ef3-9649-905ee33ee1e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.СБ_СебестоимостьТоваров" category="RecordSet">
+				<xr:TypeId>dc2f468f-1d38-4fe4-bca2-2381fef1685e</xr:TypeId>
+				<xr:ValueId>fe4b11fb-394e-41c9-9388-54742a842ff0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.СБ_СебестоимостьТоваров" category="RecordKey">
+				<xr:TypeId>5720496b-951d-4fa8-9d38-af3b9ad5f23f</xr:TypeId>
+				<xr:ValueId>676cccc0-33f5-4e66-beda-bf31d796c3c8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СБ_СебестоимостьТоваров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a60ecf10-3e46-4d3c-9c50-d453fb581c70</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="149bd38d-1f63-41c3-a0a0-693aad1d8e5f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Количество</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3c6b0529-bda8-428d-a7ce-5a70f307c121</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="5f9a02de-fef7-4191-99a1-d6fd04491a04">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Себестоимость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c5a66756-d966-4770-bdea-d6996f967044</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="18da5827-bc00-45b3-bb4c-0d3abc24481a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ab34ec58-0d43-4258-9a78-0cc6c9d4db88</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="691bfb6b-47c3-4b24-a26a-e320245f27d5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Склад</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ab8a15af-81f0-499e-b96c-da1b0aaeb350</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

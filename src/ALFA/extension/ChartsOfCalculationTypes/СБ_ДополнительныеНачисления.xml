@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ChartOfCalculationTypes uuid="36c37553-b9db-4a1b-bd06-bfe20f088cbd">
+		<InternalInfo>
+			<xr:GeneratedType name="ChartOfCalculationTypesObject.СБ_ДополнительныеНачисления" category="Object">
+				<xr:TypeId>27b3e3e0-39aa-4573-b66d-985323a32e7e</xr:TypeId>
+				<xr:ValueId>846d3ba4-faf3-467f-a3a3-b7faee520065</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesRef.СБ_ДополнительныеНачисления" category="Ref">
+				<xr:TypeId>0b9d1891-caf8-4569-a2be-5c61d00c76d1</xr:TypeId>
+				<xr:ValueId>03f3bef9-4d79-46f2-8ddc-927e07ccae4f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesSelection.СБ_ДополнительныеНачисления" category="Selection">
+				<xr:TypeId>a71c4bf1-77d5-4289-a237-cb6a455cc6d1</xr:TypeId>
+				<xr:ValueId>f9178d04-b152-4bd2-a469-51f2ae27ce9b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesList.СБ_ДополнительныеНачисления" category="List">
+				<xr:TypeId>41c8f333-edb1-4176-bb1f-cd6db5e84d11</xr:TypeId>
+				<xr:ValueId>4d20f062-5f29-4f1d-aaf4-2584aa72ef6d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesManager.СБ_ДополнительныеНачисления" category="Manager">
+				<xr:TypeId>92ab4e62-06cf-437e-aae2-89979ead347c</xr:TypeId>
+				<xr:ValueId>28d0881c-4862-44d0-815f-96e250f2eb2c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DisplacingCalculationTypes.СБ_ДополнительныеНачисления" category="DisplacingCalculationTypes">
+				<xr:TypeId>9f3654de-e91a-42da-8e8f-7795128e7dc8</xr:TypeId>
+				<xr:ValueId>60e8d20d-abe0-4127-97db-fcc725aa218f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DisplacingCalculationTypesRow.СБ_ДополнительныеНачисления" category="DisplacingCalculationTypesRow">
+				<xr:TypeId>b25f50ce-2b5e-40aa-ae3a-89dd23c260aa</xr:TypeId>
+				<xr:ValueId>47383094-21c2-4424-9870-710bc23eb8bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="BaseCalculationTypes.СБ_ДополнительныеНачисления" category="BaseCalculationTypes">
+				<xr:TypeId>319aee15-f0f7-4e41-8491-62bb117ac5ae</xr:TypeId>
+				<xr:ValueId>db2437db-693e-45ed-83a6-166f85f3c08f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="BaseCalculationTypesRow.СБ_ДополнительныеНачисления" category="BaseCalculationTypesRow">
+				<xr:TypeId>3db6d895-83a3-4d25-bc30-d64cbe9d2e27</xr:TypeId>
+				<xr:ValueId>6aaa55c7-d7e2-4ae0-9b71-b8ea01509668</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="LeadingCalculationTypes.СБ_ДополнительныеНачисления" category="LeadingCalculationTypes">
+				<xr:TypeId>3bd676cf-cd9d-4bb5-bdde-1b9f7299eb44</xr:TypeId>
+				<xr:ValueId>f8f9e4fc-a107-49d2-9f49-21e532852949</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="LeadingCalculationTypesRow.СБ_ДополнительныеНачисления" category="LeadingCalculationTypesRow">
+				<xr:TypeId>57ff6830-9e7d-4ab7-9ee1-b4a05390b075</xr:TypeId>
+				<xr:ValueId>a94a2087-ecc1-437d-bbf0-590dfdd36d15</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СБ_ДополнительныеНачисления</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d9100986-fe68-41ca-a7ef-b51d956a21da</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</ChartOfCalculationTypes>
+</MetaDataObject>

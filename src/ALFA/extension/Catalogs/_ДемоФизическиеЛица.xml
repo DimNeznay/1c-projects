@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="dceb891b-b4ee-43ea-9831-0b7014d3b8b9">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject._ДемоФизическиеЛица" category="Object">
+				<xr:TypeId>c095e386-0494-4359-b839-b440c5e893ef</xr:TypeId>
+				<xr:ValueId>7c50126f-5c70-4a79-a749-653e7e07e7e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef._ДемоФизическиеЛица" category="Ref">
+				<xr:TypeId>4ca58c0d-81e1-44e4-9168-2c545a717174</xr:TypeId>
+				<xr:ValueId>3cdc12e8-cea1-4c9f-8af7-727965c411b8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection._ДемоФизическиеЛица" category="Selection">
+				<xr:TypeId>c8e21555-9a79-4d69-b645-9ae455440e34</xr:TypeId>
+				<xr:ValueId>8e368f4c-4b7c-4955-9cc0-ed1568ea677b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList._ДемоФизическиеЛица" category="List">
+				<xr:TypeId>b384b1ea-e1fc-476b-9dc4-c157aa4ba727</xr:TypeId>
+				<xr:ValueId>d9e4abf3-4770-4a51-ae3d-e6e655180203</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager._ДемоФизическиеЛица" category="Manager">
+				<xr:TypeId>c56c9ca7-fa71-4221-97af-237ee5865389</xr:TypeId>
+				<xr:ValueId>3f1fcf3f-259f-47d3-8374-72ea03450b22</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>_ДемоФизическиеЛица</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>33e0072d-7d5b-4298-ae77-31a7cb358f5d</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

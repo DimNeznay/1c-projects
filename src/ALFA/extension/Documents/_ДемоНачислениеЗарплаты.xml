@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="009e35b3-1af5-4452-94b8-9d814eb86a2d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject._ДемоНачислениеЗарплаты" category="Object">
+				<xr:TypeId>c583ae90-4f9e-4f07-b119-03fd671d082c</xr:TypeId>
+				<xr:ValueId>f48e7ad4-1ad7-4190-b9fa-518db70ef21b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef._ДемоНачислениеЗарплаты" category="Ref">
+				<xr:TypeId>1fb63012-5ffc-44f2-abb6-350c892cc449</xr:TypeId>
+				<xr:ValueId>6c07ad88-cca1-4d7b-9dd1-5f0b1abf0032</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection._ДемоНачислениеЗарплаты" category="Selection">
+				<xr:TypeId>b3ce1791-6c48-4739-9ec5-3cc19698073a</xr:TypeId>
+				<xr:ValueId>e780af19-5002-4962-850d-da1a33b320e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList._ДемоНачислениеЗарплаты" category="List">
+				<xr:TypeId>0e790c8d-a6e4-4017-aed2-10cf984be07a</xr:TypeId>
+				<xr:ValueId>1611a918-6fb6-4129-8423-d8d01bad6516</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager._ДемоНачислениеЗарплаты" category="Manager">
+				<xr:TypeId>d2eccf73-785f-4f31-a366-42e8c3506124</xr:TypeId>
+				<xr:ValueId>ee466927-cd7f-489d-81c1-2e703ce7e1e6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>_ДемоНачислениеЗарплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6bc726e3-2f94-498d-9584-c1a54fda5b27</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="b4bae79e-838c-49d4-b8d9-8221f6e9ce09">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7b3a6c6d-124a-4003-9ec5-226eace5f0d9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef._ДемоОрганизации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="96e3009c-c73d-4d82-863d-41d379b5ab7a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПериодРегистрации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>57c5e2bf-2d86-4dfd-a313-cce6c45517ac</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="3a12633b-3786-4d27-ae11-a21a63f64e65">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection._ДемоНачислениеЗарплаты.СБ_ДополнительныеНачисления" category="TabularSection">
+						<xr:TypeId>bc8aef3d-cc02-4751-90d5-dd2f0ccce5c5</xr:TypeId>
+						<xr:ValueId>22875631-dc34-41de-ad10-897c6ad69d12</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow._ДемоНачислениеЗарплаты.СБ_ДополнительныеНачисления" category="TabularSectionRow">
+						<xr:TypeId>2c44359a-4c1d-4194-a782-cc918c6e6914</xr:TypeId>
+						<xr:ValueId>06bbe8b7-1be2-4db3-8be5-9b0061aec89e</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБ_ДополнительныеНачисления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2bf5cdd5-fcf5-4572-8a95-98e7fed31a04</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="e630c833-5cbc-4819-8fb4-845081bcfcdb">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ВидРасчета</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>d7593b40-f37c-45fb-bdaa-c1bf1b26c591</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:ChartOfCalculationTypesRef.СБ_ДополнительныеНачисления</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="1f2fddb6-a6d7-4321-b7e9-27104d1d9038">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Процент</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>baf3a35a-accf-4972-a93f-f6ef9633f14f</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>5</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="7e759a7b-5d7e-41ba-9f6f-f67e2a97f1e0">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection._ДемоНачислениеЗарплаты.Зарплата" category="TabularSection">
+						<xr:TypeId>8b7d4315-666d-4f0b-b5b0-4afe604f999c</xr:TypeId>
+						<xr:ValueId>0f076a27-e41b-42b7-8212-177788b68a52</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow._ДемоНачислениеЗарплаты.Зарплата" category="TabularSectionRow">
+						<xr:TypeId>b06e6e10-593e-40c3-8fe5-2e5292de746b</xr:TypeId>
+						<xr:ValueId>98c60222-0133-40be-afdb-7145a4dc519d</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зарплата</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>91e896a6-cdeb-4edf-8bc3-aa69f5d4834b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="495603d6-f5ce-47e4-bccb-abf32b01094a">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ФизическоеЛицо</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>8bd2847f-4231-4a3e-b625-db4442938290</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef._ДемоФизическиеЛица</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

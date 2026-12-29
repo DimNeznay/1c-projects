@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="d0c1289a-eea2-448f-aed8-38f5940c6e0a">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СБ_ИсторияМаркеровНадежности" category="Record">
+				<xr:TypeId>7852a7d1-7134-4653-a19c-c35960166edb</xr:TypeId>
+				<xr:ValueId>b2db7610-81ff-49c7-bc3a-2232bafb33f9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СБ_ИсторияМаркеровНадежности" category="Manager">
+				<xr:TypeId>f18acb09-ee97-4cec-8178-2fcf0002daa4</xr:TypeId>
+				<xr:ValueId>9ab09c07-effc-478a-b4c4-d3c9bb85d108</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СБ_ИсторияМаркеровНадежности" category="Selection">
+				<xr:TypeId>3f6bf300-4f63-47c2-a124-ae18c328e062</xr:TypeId>
+				<xr:ValueId>9c35ef7c-8b57-4fa1-ab3d-d03780b93472</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СБ_ИсторияМаркеровНадежности" category="List">
+				<xr:TypeId>1628326f-2f58-4aea-aa7e-02ce65a7c772</xr:TypeId>
+				<xr:ValueId>b7e43873-0e95-46fc-8061-c261c312c93d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СБ_ИсторияМаркеровНадежности" category="RecordSet">
+				<xr:TypeId>f95bf6dd-d217-412b-a9d7-42a3879866dd</xr:TypeId>
+				<xr:ValueId>b1a437b3-8299-4fa7-a866-4205921b4dee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СБ_ИсторияМаркеровНадежности" category="RecordKey">
+				<xr:TypeId>a1719f9d-efa8-470a-9ef4-5288ce16a487</xr:TypeId>
+				<xr:ValueId>a86eee8b-164d-4ea2-b3db-ce089fe2c761</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СБ_ИсторияМаркеровНадежности" category="RecordManager">
+				<xr:TypeId>04264e96-fa24-4fdb-bc28-bc32c6f1dcba</xr:TypeId>
+				<xr:ValueId>a60a2ce5-559f-4fef-955d-6c52f76f6dcf</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СБ_ИсторияМаркеровНадежности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>16a352d6-269b-418d-b61d-d236ffe14a6f</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="802f8eff-2c68-4c68-8dd5-2330cf91044b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2e5d9485-8f05-4387-9814-23e7cc3ec683</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.СБ_СтатусыНадежности</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="680f3022-e695-4317-bc7b-3027b1903754">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c29d2775-0296-4354-a458-cb6fd90ebaaa</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

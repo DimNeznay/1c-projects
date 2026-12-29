@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CalculationRegister uuid="b77ed83e-e37b-4916-8ff7-effabd1212f4">
+		<InternalInfo>
+			<xr:GeneratedType name="CalculationRegisterRecord.СБ_ДополнительныеНачисления" category="Record">
+				<xr:TypeId>74f4ebec-2981-4f07-abcd-181197ef5e1c</xr:TypeId>
+				<xr:ValueId>341ea66a-bfdb-4d77-9798-6e6fcc8c7563</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CalculationRegisterManager.СБ_ДополнительныеНачисления" category="Manager">
+				<xr:TypeId>ed953d89-86c6-447b-bbde-e83f107ed1a9</xr:TypeId>
+				<xr:ValueId>9c1e1f0a-e4c6-40ac-9890-23f203d94c95</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CalculationRegisterSelection.СБ_ДополнительныеНачисления" category="Selection">
+				<xr:TypeId>c5ed8886-954b-422c-8232-d6736eea5e1a</xr:TypeId>
+				<xr:ValueId>b29b5932-0421-4d3f-8252-829641f503b2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CalculationRegisterList.СБ_ДополнительныеНачисления" category="List">
+				<xr:TypeId>cbcf14d4-96ea-428a-b29f-1f3f5b59bfdf</xr:TypeId>
+				<xr:ValueId>e9add4c6-5c48-48a3-8e81-0b8c6d718180</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CalculationRegisterRecordSet.СБ_ДополнительныеНачисления" category="RecordSet">
+				<xr:TypeId>f91832e6-0411-451f-b7cb-7b10cbf04f61</xr:TypeId>
+				<xr:ValueId>5a28003c-57ac-4d84-bdbf-bd09c3907596</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CalculationRegisterRecordKey.СБ_ДополнительныеНачисления" category="RecordKey">
+				<xr:TypeId>64807ce3-0461-430b-8c14-77a8c646b50c</xr:TypeId>
+				<xr:ValueId>e3048258-fdcc-4e20-8739-95ea90295787</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="RecalculationsManager.СБ_ДополнительныеНачисления" category="Recalcs">
+				<xr:TypeId>c9e07fac-350e-49f8-9b3f-8774172fd79e</xr:TypeId>
+				<xr:ValueId>49d7f547-42d6-48b3-80ed-ec340d2046db</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СБ_ДополнительныеНачисления</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ab1f0fba-7ad3-45e9-aaa9-a5954253253c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="293b465a-e456-4347-a7c7-4dedae6d2bd6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Результат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9e3df133-98e8-453e-a3db-51a865d4d8a1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="9e601904-1966-4271-ac95-782cda7f5ee1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3c453fa7-c342-42ed-8b1b-66a9a3fccfde</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef._ДемоОрганизации</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="92ea9b07-dbec-4e38-a4b7-cb7b6ad1ad72">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ФизическоеЛицо</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7dc73d68-f430-4b45-81b8-59409dca5d23</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef._ДемоФизическиеЛица</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</CalculationRegister>
+</MetaDataObject>

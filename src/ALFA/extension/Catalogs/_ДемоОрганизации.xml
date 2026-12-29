@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="7d8df816-d864-40bd-a897-56c0e4d34840">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject._ДемоОрганизации" category="Object">
+				<xr:TypeId>3184e98a-ce4a-4083-9a22-e49587af25b5</xr:TypeId>
+				<xr:ValueId>c90b099d-72b1-4702-89d9-a20c785c150c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef._ДемоОрганизации" category="Ref">
+				<xr:TypeId>d8bf38b0-95a2-4a7e-9503-2dd2a1146c56</xr:TypeId>
+				<xr:ValueId>ed493ef9-639e-423c-bd45-f797823d8467</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection._ДемоОрганизации" category="Selection">
+				<xr:TypeId>9143e364-ed95-4a1a-b9b0-cf9e6235eddc</xr:TypeId>
+				<xr:ValueId>dd31894c-b39e-4d2e-a486-1c7e3f990a15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList._ДемоОрганизации" category="List">
+				<xr:TypeId>f9194865-a0df-4aed-8266-5da892196fff</xr:TypeId>
+				<xr:ValueId>94014d10-0c3a-4007-91cf-ca9cbd749c57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager._ДемоОрганизации" category="Manager">
+				<xr:TypeId>675cd3ac-b12b-4228-9309-a7d91516a0b8</xr:TypeId>
+				<xr:ValueId>80f93451-7eb8-478e-aacb-ddf41c8130b3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>_ДемоОрганизации</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b8a966ba-3452-44df-91d0-7040ecd3e4c2</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
