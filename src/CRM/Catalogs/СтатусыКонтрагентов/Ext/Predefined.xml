@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="b34139b9-da6d-4552-b352-fe28909f39f8">
+		<Name>VipКлиент</Name>
+		<Code>000000004</Code>
+		<Description>Vip клиент</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="8a2df7f6-115f-406b-909a-b6bb22e5e9cb">
+		<Name>НеРаботаем</Name>
+		<Code>000000002</Code>
+		<Description>Не работаем</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="7662bc9c-9089-434a-b9dd-98e69b71c7fc">
+		<Name>ПостоянныйКлиент</Name>
+		<Code>000000003</Code>
+		<Description>Постоянный клиент</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1ca8d46c-f390-4755-a04d-dfeeeb382610">
+		<Name>ПотенциальныйКлиент</Name>
+		<Code>000000001</Code>
+		<Description>Потенциальный клиент</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
